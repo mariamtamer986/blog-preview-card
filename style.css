@@ -1,7 +1,10 @@
 body {
     background-color: #F4D04E;
     font-family: "Figtree", sans-serif;
-
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
 }
 
 .card {
@@ -13,11 +16,11 @@ body {
     background-color: white;
     border-radius: 10px;
     border: 1px solid black;
-    width: 20%;
+    max-width: 350px;
 }
 
-.card img {
-    width: 90%;
+.card .illustration {
+    width: 85%;
     align-self: center;
     border-radius: 5px;
 }
@@ -26,8 +29,7 @@ body {
     background-color: #F4D04E;
     border-radius: 5px;
     text-align: center;
-    padding: 5px;
-    width: 30%;
+    padding: 5px 10px;
 }
 
 .card .pub {
@@ -56,16 +58,11 @@ body {
 .profile {
     display: flex;
     justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
 }
 
 .profile img {
-    width: 10%;
-    height: 10%;
-    border-radius: 5px;
-    padding: 10px 10px 15px 10px;
-}
-
-.profile h4 {
-    margin: 0px;
-    padding: 5px;
+    width: 50px;
+    height: 50px;
 }
