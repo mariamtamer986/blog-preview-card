@@ -5,6 +5,8 @@ body {
     flex-direction: column;
     align-items: center;
     height: 100vh;
+    justify-content: center;
+    margin: 0px;
 }
 
 .card {
@@ -15,14 +17,22 @@ body {
 
     background-color: white;
     border-radius: 10px;
-    border: 1px solid black;
+    border: 2px solid black;
     max-width: 350px;
+    max-height: fit-content;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    box-shadow: 7px 7px #111111;
+
+    margin-top: auto;
+    margin-bottom: auto;
 }
 
 .card .illustration {
-    width: 85%;
-    align-self: center;
-    border-radius: 5px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
 }
 
 .card .label {
@@ -30,14 +40,19 @@ body {
     border-radius: 5px;
     text-align: center;
     padding: 5px 10px;
+    color: #111111;
+    font-weight: 800;
+    font-size: 14px;
+    margin-bottom: 15px;
 }
 
 .card .pub {
-    font-weight: 500;
+    font-weight: 600;
     color: #111111;
     font-size: 14px;
     line-height: 150%;
     letter-spacing: 0px;
+    margin: 0px;
 }
 
 .card h1 {
@@ -45,6 +60,9 @@ body {
     font-size: 24px;
     line-height: 150%;
     letter-spacing: 0px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+    font-weight: 800;
 }
 
 .card p {
@@ -53,6 +71,7 @@ body {
     font-size: 16px;
     line-height: 150%;
     letter-spacing: 0px;
+    margin-bottom: 5px;
 }
 
 .profile {
@@ -60,9 +79,15 @@ body {
     justify-content: flex-start;
     align-items: center;
     gap: 15px;
+    margin-bottom: 5px;
 }
 
 .profile img {
-    width: 50px;
-    height: 50px;
+    width: 30px;
+    height: 30px;
+}
+
+.profile h4 {
+    color: #111111;
+    font-weight: 800;
 }
